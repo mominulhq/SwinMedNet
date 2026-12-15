@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SwinMedNet"
+type: software
+authors:
+  - family-names: Haque
+    given-names: Md. Mominul
+repository-code: "https://github.com/mominulhq/SwinMedNet"
+keywords:
+  - swin transformer
+  - medical image classification
+  - diabetic retinopathy
+  - MedMNIST
+  - RetinaMNIST
+preferred-citation:
+  type: conference-paper
+  title: "SwinMedNet: Leveraging Swin Transformer for Robust Diabetic Retinopathy Classification from the RetinaMNIST2D Dataset"
+  authors:
+    - family-names: Haque
+      given-names: Md. Mominul
+      affiliation: "Department of CSE, Stamford University Bangladesh"
+    - family-names: Akter
+      given-names: Sweety
+      affiliation: "Department of CSE, Stamford University Bangladesh"
+    - family-names: Ashrafi
+      given-names: Adnan Ferdous
+      affiliation: "Department of CSE, Stamford University Bangladesh"
+  collection-title: "2024 6th International Conference on Electrical Engineering and Information & Communication Technology (ICEEICT)"
+  conference:
+    name: "2024 6th International Conference on Electrical Engineering and Information & Communication Technology (ICEEICT)"
+    city: Dhaka
+    country: BD
+    date-start: 2024-05-02
+    date-end: 2024-05-04
+  publisher:
+    name: IEEE
+  start: 1286
+  end: 1291
+  year: 2024
+  doi: "10.1109/ICEEICT62016.2024.10534544"
+  url: "https://ieeexplore.ieee.org/abstract/document/10534544"
