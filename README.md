@@ -6,6 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1109%2FICEEICT62016.2024.10534544-blue)](https://doi.org/10.1109/ICEEICT62016.2024.10534544)
 [![Framework](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
 [![Dataset](https://img.shields.io/badge/Data-MedMNIST-6f42c1)](https://medmnist.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Official TensorFlow/Keras implementation of **SwinMedNet**, a Swin Transformer–based classifier for low-resolution medical images, published at the *2024 6th International Conference on Electrical Engineering and Information & Communication Technology (ICEEICT)*, Dhaka, Bangladesh.
 
@@ -56,6 +57,7 @@ Input (28×28×C) ─► 2×2 patches (14×14) ─► Linear embedding + positio
 SwinMedNet/
 ├── SwinMedNet_Tenserflow_V01.ipynb   # Full pipeline: data, model, training, evaluation
 ├── CITATION.cff                      # Citation metadata (GitHub "Cite this repository")
+├── LICENSE                           # MIT
 └── README.md
 ```
 
@@ -114,3 +116,7 @@ If you find this work useful in your research, please cite:
 
 - [MedMNIST v2](https://medmnist.com/): Yang *et al.*, "MedMNIST v2 – A large-scale lightweight benchmark for 2D and 3D biomedical image classification," *Scientific Data*, 2023.
 - [Swin Transformer](https://github.com/microsoft/Swin-Transformer): Liu *et al.*, "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows," *ICCV*, 2021.
+
+## License
+
+This project is released under the [MIT License](LICENSE).

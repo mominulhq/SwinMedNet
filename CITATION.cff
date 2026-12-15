@@ -6,6 +6,7 @@ authors:
   - family-names: Haque
     given-names: Md. Mominul
 repository-code: "https://github.com/mominulhq/SwinMedNet"
+license: MIT
 keywords:
   - swin transformer
   - medical image classification
